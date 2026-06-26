@@ -1,0 +1,25 @@
+{
+  "name": "Asociación Fútbol Cerro Navia",
+  "short_name": "AFCN",
+  "description": "Liga oficial de fútbol de Cerro Navia - Tablas y fixture",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1a12",
+  "theme_color": "#1a6b2e",
+  "orientation": "portrait-primary",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
